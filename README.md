@@ -1,5 +1,17 @@
-# 2024-2025-T3_CSC919D_CEMPRON_MP
-# 2024-2025-T3_CSC919D_CEMPRON_MP
-# 2024-2025-T3_CSC919D_CEMPRON_MP
-# 2024-2025-T3_CSC919D_CEMPRON_MP
-# 2024-2025-T3_CSC919D_CEMPRON_MP
+# Dataset Complexity in Joint and Continual Traning
+
+In the context of vision based classification tasks, the complexity of a model is dependent on the distance and overlap between the category distributions. An additional challenge is introduced when combining datasets and training them jointly and continually. Different combination methods yield different performances and this study aims to determine the complexity of a dataset and its effect on the different combination in terms of model development.
+
+## config
+
+pip install pytorch and avalanche. Use jupyter notebook
+
+## files
+
+For the joint training  experiment run mpMNISTcontaminated.ipynb
+
+For continual training experiment run mpCONTINUAL.ipynb
+
+## datasets
+
+I have only included the clean MNIST and 25% intra overlap dataset. Expermiment needs 9 others. Message me if you want those as well. But the Two datasets are enough to run enough cells in the notebook to see the general result. Other cells are very similar, only uses different dataset and generates different result
