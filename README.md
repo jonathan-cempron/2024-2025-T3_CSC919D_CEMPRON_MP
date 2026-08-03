@@ -8,10 +8,12 @@ pip install pytorch and avalanche. Use jupyter notebook
 
 ## files
 
+unzip the MNIST dataset files
+
 For the joint training  experiment run mpMNISTcontaminated.ipynb
 
 For continual training experiment run mpCONTINUAL.ipynb
 
 ## datasets
 
-I have only included the clean MNIST and 25% intra overlap dataset. Expermiment needs 9 others. Message me if you want those as well. But the Two datasets are enough to run enough cells in the notebook to see the general result. Other cells are very similar, only uses different dataset and generates different result
+I have only included the clean MNIST and 25% intra overlap dataset. Expermiment needs 9 others, different schemes inter and intra and different overlap 25,50,75,and100%. Message me if you want those as well. But the Two datasets are enough to run enough cells in the notebook to see the general result. Other cells are very similar, only uses different dataset and generates different result
