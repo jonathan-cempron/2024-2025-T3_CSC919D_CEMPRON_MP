@@ -12,7 +12,15 @@ unzip the MNIST dataset files
 
 For the joint training  experiment run mpMNISTcontaminated.ipynb
 
-For continual training experiment run mpCONTINUAL.ipynb
+For continual training experiment with contaminated data run mpCONTINUAL.ipynb
+
+For testing diferent continual strategies mpCONTINUAL-MethodTest.ipynb
+
+logs after running the tests are in folders
+ContinualContaminatedLogs/
+ContinualMethodLogs/
+
+Values from the logs are manualy extracted and encoded into plots.ipynb
 
 ## datasets
 

@@ -1,0 +1,165 @@
+-- >> Start of training phase << --
+-- Starting training on experience 0 (Task 0) from train stream --
+Epoch 0 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 2.2427
+	Loss_MB/train_phase/train_stream/Task000 = 2.1629
+	RunningTime_Epoch/train_phase/train_stream/Task000 = 8.5359
+	Time_Epoch/train_phase/train_stream/Task000 = 68.7449
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.0637
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.2865
+Epoch 1 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 1.9138
+	Loss_MB/train_phase/train_stream/Task000 = 1.4618
+	RunningTime_Epoch/train_phase/train_stream/Task000 = 0.4142
+	Time_Epoch/train_phase/train_stream/Task000 = 5.1197
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.4913
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.5158
+Epoch 2 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.9181
+	Loss_MB/train_phase/train_stream/Task000 = 0.9159
+	RunningTime_Epoch/train_phase/train_stream/Task000 = 0.4067
+	Time_Epoch/train_phase/train_stream/Task000 = 5.1480
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.4953
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.4971
+Epoch 3 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 1.1901
+	Loss_MB/train_phase/train_stream/Task000 = 1.6064
+	RunningTime_Epoch/train_phase/train_stream/Task000 = 0.3929
+	Time_Epoch/train_phase/train_stream/Task000 = 4.8994
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.4994
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.4771
+Epoch 4 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.7893
+	Loss_MB/train_phase/train_stream/Task000 = 0.7538
+	RunningTime_Epoch/train_phase/train_stream/Task000 = 0.3935
+	Time_Epoch/train_phase/train_stream/Task000 = 4.8483
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.4974
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.5072
+Epoch 5 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.7369
+	Loss_MB/train_phase/train_stream/Task000 = 0.7725
+	RunningTime_Epoch/train_phase/train_stream/Task000 = 0.4388
+	Time_Epoch/train_phase/train_stream/Task000 = 5.0451
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.5070
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.5287
+Epoch 6 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.7926
+	Loss_MB/train_phase/train_stream/Task000 = 0.7651
+	RunningTime_Epoch/train_phase/train_stream/Task000 = 0.3953
+	Time_Epoch/train_phase/train_stream/Task000 = 4.8687
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.5045
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.4928
+Epoch 7 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.7209
+	Loss_MB/train_phase/train_stream/Task000 = 0.7082
+	RunningTime_Epoch/train_phase/train_stream/Task000 = 0.3938
+	Time_Epoch/train_phase/train_stream/Task000 = 4.8668
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.5055
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.5129
+Epoch 8 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.7101
+	Loss_MB/train_phase/train_stream/Task000 = 0.7008
+	RunningTime_Epoch/train_phase/train_stream/Task000 = 0.4463
+	Time_Epoch/train_phase/train_stream/Task000 = 5.1082
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.5019
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.5129
+Epoch 9 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.7101
+	Loss_MB/train_phase/train_stream/Task000 = 0.7152
+	RunningTime_Epoch/train_phase/train_stream/Task000 = 0.3998
+	Time_Epoch/train_phase/train_stream/Task000 = 5.0153
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.5080
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.4914
+Epoch 10 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.7061
+	Loss_MB/train_phase/train_stream/Task000 = 0.7132
+	RunningTime_Epoch/train_phase/train_stream/Task000 = 0.4161
+	Time_Epoch/train_phase/train_stream/Task000 = 5.1088
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.4996
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.5043
+Epoch 11 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.6984
+	Loss_MB/train_phase/train_stream/Task000 = 0.6994
+	RunningTime_Epoch/train_phase/train_stream/Task000 = 0.4483
+	Time_Epoch/train_phase/train_stream/Task000 = 5.1710
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.5079
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.4986
+Epoch 12 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.6989
+	Loss_MB/train_phase/train_stream/Task000 = 0.6933
+	RunningTime_Epoch/train_phase/train_stream/Task000 = 0.4098
+	Time_Epoch/train_phase/train_stream/Task000 = 5.0670
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.5097
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.5158
+Epoch 13 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.6960
+	Loss_MB/train_phase/train_stream/Task000 = 0.6953
+	RunningTime_Epoch/train_phase/train_stream/Task000 = 0.3994
+	Time_Epoch/train_phase/train_stream/Task000 = 5.1300
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.5091
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.5115
+Epoch 14 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.6943
+	Loss_MB/train_phase/train_stream/Task000 = 0.6911
+	RunningTime_Epoch/train_phase/train_stream/Task000 = 0.3928
+	Time_Epoch/train_phase/train_stream/Task000 = 4.8506
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.5125
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.4971
+Epoch 15 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.6950
+	Loss_MB/train_phase/train_stream/Task000 = 0.6985
+	RunningTime_Epoch/train_phase/train_stream/Task000 = 0.3904
+	Time_Epoch/train_phase/train_stream/Task000 = 4.8738
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.5069
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.4699
+Epoch 16 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.6938
+	Loss_MB/train_phase/train_stream/Task000 = 0.6918
+	RunningTime_Epoch/train_phase/train_stream/Task000 = 0.4487
+	Time_Epoch/train_phase/train_stream/Task000 = 5.1092
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.5160
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.5186
+Epoch 17 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.6934
+	Loss_MB/train_phase/train_stream/Task000 = 0.6893
+	RunningTime_Epoch/train_phase/train_stream/Task000 = 0.4000
+	Time_Epoch/train_phase/train_stream/Task000 = 5.1487
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.5159
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.5372
+Epoch 18 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.6936
+	Loss_MB/train_phase/train_stream/Task000 = 0.6935
+	RunningTime_Epoch/train_phase/train_stream/Task000 = 0.4348
+	Time_Epoch/train_phase/train_stream/Task000 = 5.2019
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.5137
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.5186
+Epoch 19 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.6934
+	Loss_MB/train_phase/train_stream/Task000 = 0.6935
+	RunningTime_Epoch/train_phase/train_stream/Task000 = 0.4635
+	Time_Epoch/train_phase/train_stream/Task000 = 5.2740
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.5195
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.5473
+Epoch 20 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.6939
+	Loss_MB/train_phase/train_stream/Task000 = 0.6862
+	RunningTime_Epoch/train_phase/train_stream/Task000 = 0.4075
+	Time_Epoch/train_phase/train_stream/Task000 = 5.0012
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.5122
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.5716
+Epoch 21 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.6950
+	Loss_MB/train_phase/train_stream/Task000 = 0.6961
+	RunningTime_Epoch/train_phase/train_stream/Task000 = 0.3931
+	Time_Epoch/train_phase/train_stream/Task000 = 4.8764
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.5068
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.5072
+Epoch 22 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.6940
+	Loss_MB/train_phase/train_stream/Task000 = 0.6927
+	RunningTime_Epoch/train_phase/train_stream/Task000 = 0.4393
+	Time_Epoch/train_phase/train_stream/Task000 = 5.0497
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.5108
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.5100
+Epoch 23 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.6929
